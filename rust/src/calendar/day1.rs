@@ -1,7 +1,5 @@
-use std::collections::HashMap;
-
 use crate::Solution;
-use crate::transform::Transform;
+use std::collections::HashMap;
 
 pub fn solve(input: String) -> Solution {
     let mut occurences = HashMap::<u64, u32>::new();
