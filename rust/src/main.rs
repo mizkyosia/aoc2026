@@ -27,10 +27,11 @@ fn main() {
 
                 let start = Instant::now();
                 let sol = func(input);
+                let end = Instant::now();
                 println!("\n=== Day {:02} ===", day);
                 println!("  · Part 1: {}", sol.0);
                 println!("  · Part 2: {}", sol.1);
-                println!("  · Time : {:?}", Instant::now() - start);
+                println!("  · Time : {:?}", end - start);
             }
         } else if !first {
             break;
